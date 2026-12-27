@@ -1,3 +1,5 @@
+package file;
+
 
 import java.util.Scanner;
 
@@ -26,3 +28,4 @@ public class J02010_SAPXEPDOICHOTRUCTIEP {
 		sc.close();
 	}
 }
+

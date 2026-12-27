@@ -1,3 +1,5 @@
+package file;
+
 import java.util.*;
 class ThiSinh{
     private String Ten;
@@ -27,3 +29,4 @@ public class J04005 {
         sc.close();
     }
 }
+

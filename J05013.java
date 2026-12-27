@@ -1,3 +1,5 @@
+package file;
+
 import java.util.*;
 
 class NhanVien implements Comparable<NhanVien> {
@@ -68,3 +70,4 @@ public class J05013 {
         sc.close();
     }
 }
+

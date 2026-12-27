@@ -1,3 +1,5 @@
+package file.TH3;
+
 import java.io.*;
 import java.util.*;
 
@@ -5,7 +7,7 @@ public class bai4 {
     public static void main(String[] args) throws IOException {
         BufferedReader br = new BufferedReader(
                 new InputStreamReader(new FileInputStream("VANBAN.in"), "UTF-8"));
-        br.readLine(); // bỏ dòng N
+        br.readLine(); // bá» dÃ²ng N
 
         Map<String, Integer> map = new HashMap<>();
         String line;

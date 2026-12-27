@@ -1,3 +1,5 @@
+package file;
+
 
 import java.util.Scanner;
 
@@ -15,3 +17,4 @@ public class J01021_TICHLUYTHUA {
 
 	}
 }
+

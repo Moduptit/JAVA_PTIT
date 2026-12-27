@@ -1,10 +1,12 @@
+package file.TH3;
+
 import java.io.*;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 import java.util.*;
 
 public class Main {
-    // In số: bỏ số 0 thừa, tối đa 2 chữ số thập phân, không dùng ký hiệu khoa học
+    // In sá»‘: bá» sá»‘ 0 thá»«a, tá»‘i Ä‘a 2 chá»¯ sá»‘ tháº­p phÃ¢n, khÃ´ng dÃ¹ng kÃ½ hiá»‡u khoa há»c
     static String fmt(BigDecimal x) {
         return x.setScale(2, RoundingMode.HALF_UP).stripTrailingZeros().toPlainString();
     }
@@ -14,7 +16,7 @@ public class Main {
         BufferedReader br = new BufferedReader(
                 f.exists() ? new FileReader(f) : new InputStreamReader(System.in));
 
-        // Đọc tất cả dòng không rỗng
+        // Äá»c táº¥t cáº£ dÃ²ng khÃ´ng rá»—ng
         List<String> lines = new ArrayList<>();
         String s;
         while ((s = br.readLine()) != null) {
@@ -35,15 +37,15 @@ public class Main {
             int sl = Integer.parseInt(p[0]);
             BigDecimal gia = new BigDecimal(p[1]);
 
-            // Mã sản phẩm: loại + số thứ tự 3 chữ số
+            // MÃ£ sáº£n pháº©m: loáº¡i + sá»‘ thá»© tá»± 3 chá»¯ sá»‘
             String ma = loai + String.format("%03d", i);
 
-            // Thành tiền
+            // ThÃ nh tiá»n
             BigDecimal tt = gia.multiply(BigDecimal.valueOf(sl));
             if (loai.equalsIgnoreCase("A")) tt = tt.multiply(new BigDecimal("0.90"));
             else if (loai.equalsIgnoreCase("B")) tt = tt.multiply(new BigDecimal("0.95"));
 
-            // Xếp loại
+            // Xáº¿p loáº¡i
             String xepLoai;
             if (sl < 30) xepLoai = "ngung ban";
             else if (sl <= 50) xepLoai = "ban";

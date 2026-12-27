@@ -1,3 +1,5 @@
+package file;
+
 
 import java.util.Scanner;
 
@@ -33,3 +35,4 @@ public class J01010_CATDOI {
 		sc.close();
 	}
 }
+

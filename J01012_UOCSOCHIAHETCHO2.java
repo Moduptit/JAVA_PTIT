@@ -1,3 +1,5 @@
+package file;
+
 
 import java.util.Scanner;
 
@@ -23,3 +25,4 @@ public class J01012_UOCSOCHIAHETCHO2 {
 		sc.close();
 	}
 }
+

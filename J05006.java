@@ -1,3 +1,5 @@
+package file;
+
 import java.util.*;
 
 class NhanVien {
@@ -36,3 +38,4 @@ public class J05006 {
         sc.close();
     }
 }
+

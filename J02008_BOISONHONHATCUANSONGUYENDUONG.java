@@ -1,3 +1,5 @@
+package file;
+
 
 import java.util.Scanner;
 
@@ -32,3 +34,4 @@ public class J02008_BOISONHONHATCUANSONGUYENDUONG {
 		sc.close();
 	}
 }
+

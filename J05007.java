@@ -1,3 +1,5 @@
+package file;
+
 import java.time.*;
 import java.time.format.*;
 import java.util.*;
@@ -48,3 +50,4 @@ public class J05007 {
         sc.close();
     }
 }
+

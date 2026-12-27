@@ -1,3 +1,5 @@
+package file;
+
 import java.util.*;
 class PhanSo{
     private long tuso;
@@ -37,3 +39,4 @@ public class J04003 {
         sc.close();
     }
 }
+

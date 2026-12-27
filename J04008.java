@@ -1,3 +1,5 @@
+package file;
+
 import java.util.*;
 class Point{
     private double x;
@@ -78,3 +80,4 @@ public class J04008 {
         sc.close();
     }
 }
+

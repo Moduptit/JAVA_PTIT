@@ -1,3 +1,5 @@
+package file;
+
 import java.util.*;
 class SinhVien{
     private String Ma; 
@@ -37,3 +39,4 @@ public class J04006 {
         sc.close();
     }
 }
+

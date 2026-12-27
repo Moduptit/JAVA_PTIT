@@ -1,3 +1,5 @@
+package file;
+
 
 import java.util.Scanner;
 
@@ -19,3 +21,4 @@ public class J01011_BOISOCHUNGUOCSOCHUNG {
 		sc.close();
 	}
 }
+

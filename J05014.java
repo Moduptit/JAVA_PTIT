@@ -1,3 +1,5 @@
+package file;
+
 import java.util.*;
 
 class GiaoVien {
@@ -26,3 +28,4 @@ public class J05014 {
         sc.close();
     }
 }
+

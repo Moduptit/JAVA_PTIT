@@ -1,3 +1,5 @@
+package file;
+
 
 import java.util.Scanner;
 
@@ -22,3 +24,4 @@ public class J01026_SOCHINHPHUONG {
 		sc.close();
 	}
 }
+

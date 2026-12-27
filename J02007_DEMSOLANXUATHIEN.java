@@ -1,3 +1,5 @@
+package file;
+
 
 import java.util.Scanner;
 
@@ -24,3 +26,4 @@ public class J02007_DEMSOLANXUATHIEN {
 		sc.close();
 	}
 }
+

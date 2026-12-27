@@ -1,3 +1,5 @@
+package file;
+
 
 import java.util.Scanner;
 
@@ -18,3 +20,4 @@ public class J01006_TINHSOFIBONACCI {
 		sc.close();
 	}
 }
+

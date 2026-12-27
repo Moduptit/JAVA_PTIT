@@ -1,3 +1,5 @@
+package file;
+
 
 import java.util.Scanner;
 
@@ -14,3 +16,4 @@ public class J01009_TONGGIAITHUA {
 		sc.close();
 	}
 }
+

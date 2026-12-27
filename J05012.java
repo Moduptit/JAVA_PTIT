@@ -1,3 +1,5 @@
+package file;
+
 import java.util.*;
 
 class HoaDon implements Comparable<HoaDon> {
@@ -47,3 +49,4 @@ public class J05012 {
         sc.close();
     }
 }
+

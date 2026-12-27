@@ -1,3 +1,5 @@
+package file;
+
 
 import java.util.Scanner;
 
@@ -30,3 +32,4 @@ public class J01018_SOKHONGLIENKE {
 		sc.close();
 	}
 }
+

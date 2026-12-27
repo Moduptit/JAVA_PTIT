@@ -1,3 +1,5 @@
+package file;
+
 
 import java.util.Scanner;
 
@@ -13,3 +15,4 @@ public class J01005_CHIATAMGIAC {
 		sc.close();
 	}
 }
+

@@ -1,3 +1,5 @@
+package file;
+
 import java.util.*;
 
 class ThiSinh {
@@ -48,3 +50,4 @@ public class J05009 {
         sc.close();
     }
 }
+

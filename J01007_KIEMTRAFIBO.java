@@ -1,3 +1,5 @@
+package file;
+
 
 import java.util.Scanner;
 
@@ -25,3 +27,4 @@ public class J01007_KIEMTRAFIBO {
 		scanner.close();
 	}
 }
+

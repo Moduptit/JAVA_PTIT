@@ -1,3 +1,5 @@
+package file;
+
 
 import java.util.*;
 
@@ -41,3 +43,4 @@ public class J05008_ver1 {
         sc.close();
     }
 }
+
