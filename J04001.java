@@ -36,7 +36,6 @@ class Point{
     public double distance(Point p2){
         double dx = Math.abs(this.x - p2.x);
         double dy = Math.abs(this.y - p2.y);
-
         return Math.sqrt(dx * dx + dy * dy);
     }
     public static double distance(Point p1, Point p2){

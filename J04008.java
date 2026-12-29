@@ -32,7 +32,6 @@ class Point{
     public static double distance(Point p1, Point p2){
         double d1 = p1.x - p2.x;
         double d2 = p1.y - p2.y;
-
         return Math.sqrt(d1*d1 + d2*d2);
     }
     //check 3 diem thang hang

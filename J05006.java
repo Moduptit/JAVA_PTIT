@@ -1,5 +1,4 @@
 package file;
-
 import java.util.*;
 
 class NhanVien {
@@ -24,7 +23,6 @@ class NhanVien {
         System.out.printf("%s %s %s %s %s %s %s\n", ma, ten, sex, ns, dc, mst, nk);
     }
 }
-
 public class J05006 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
